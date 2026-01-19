@@ -1,0 +1,9 @@
+using System.ComponentModel.DataAnnotations;
+
+namespace PurchaseOrders.Api.DTOs;
+
+public class LoginResponseDto
+{
+    public string AccessToken { get; set; } = string.Empty;
+    public DateTime ExpiresAt { get; set; }
+}

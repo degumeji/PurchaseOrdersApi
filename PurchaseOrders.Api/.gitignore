@@ -1,0 +1,14 @@
+
+---
+
+# 5️⃣ .gitignore (RECOMENDADO)
+
+```gitignore
+bin/
+obj/
+.vs/
+.vscode/
+*.user
+*.db
+*.sqlite
+appsettings.Development.json
